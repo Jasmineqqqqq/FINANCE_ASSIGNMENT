@@ -1,4 +1,4 @@
-# MLOps Task 0 — Rolling-Mean Signal Batch Job
+# MLOps Task  — Rolling-Mean Signal Batch Job
 
 A minimal, production-style batch job:
 
