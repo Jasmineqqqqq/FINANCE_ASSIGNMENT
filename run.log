@@ -1,0 +1,8 @@
+2026-07-07T14:33:46 | INFO | mlops_task | Run started.
+2026-07-07T14:33:46 | INFO | mlops_task | Loaded config: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-07-07T14:33:47 | INFO | mlops_task | Deterministic seed set to 42.
+2026-07-07T14:33:47 | INFO | mlops_task | Loaded dataset: rows=10000 columns=['timestamp', 'open', 'high', 'low', 'close', 'volume_btc', 'volume_usd']
+2026-07-07T14:33:47 | INFO | mlops_task | Computed rolling mean (window=5). Warm-up rows forced to signal=0: 4
+2026-07-07T14:33:47 | INFO | mlops_task | Generated binary signal column. Positive signals: 4989/10000
+2026-07-07T14:33:47 | INFO | mlops_task | Metrics summary: {'version': 'v1', 'rows_processed': 10000, 'metric': 'signal_rate', 'value': 0.4989, 'latency_ms': 80.697, 'seed': 42, 'status': 'success'}
+2026-07-07T14:33:47 | INFO | mlops_task | Run succeeded in 80.697 ms. status=success
